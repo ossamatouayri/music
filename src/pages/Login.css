@@ -1,0 +1,104 @@
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: radial-gradient(circle at center, rgba(106, 13, 173, 0.1) 0%, var(--bg-primary) 100%);
+}
+
+.login-container {
+  width: 100%;
+  max-width: 450px;
+  padding: 50px;
+  border-radius: 32px;
+}
+
+.login-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.login-header .logo {
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.login-header h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.login-header p {
+  color: var(--color-gray);
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.form-group label {
+  font-size: 0.9rem;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--color-gray);
+}
+
+.form-group input {
+  padding: 15px;
+  background: var(--bg-tertiary);
+  border: 1px solid var(--glass-border);
+  border-radius: 12px;
+  color: var(--color-white);
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.form-group input:focus {
+  border-color: var(--color-gold);
+}
+
+.form-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.85rem;
+}
+
+.remember-me {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  color: var(--color-gray);
+}
+
+.forgot-password {
+  color: var(--color-gold);
+}
+
+.login-btn {
+  padding: 15px;
+  margin-top: 10px;
+}
+
+.login-footer {
+  margin-top: 40px;
+  text-align: center;
+  font-size: 0.95rem;
+  color: var(--color-gray);
+}
+
+@media (max-width: 480px) {
+  .login-container { padding: 40px 20px; }
+}

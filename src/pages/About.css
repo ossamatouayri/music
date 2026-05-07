@@ -1,0 +1,92 @@
+.about-hero {
+  padding: 160px 0 80px;
+  text-align: center;
+  background: var(--bg-secondary);
+}
+
+.about-hero h1 {
+  font-size: 3.5rem;
+  margin-bottom: 20px;
+}
+
+.about-hero p {
+  font-size: 1.2rem;
+  color: var(--color-gray);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.about-content {
+  padding: 100px 0;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+.about-text h2 {
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+}
+
+.about-text p {
+  color: var(--color-gray);
+  margin-bottom: 20px;
+  font-size: 1.1rem;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.stat-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.stat-num {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: var(--color-gold);
+}
+
+.stat-label {
+  color: var(--color-gray);
+  font-weight: 500;
+}
+
+.values {
+  padding: 100px 0;
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.value-card {
+  padding: 40px;
+  border-radius: 24px;
+  text-align: center;
+}
+
+.value-card h3 {
+  margin: 25px 0 15px;
+}
+
+.value-card p {
+  color: var(--color-gray);
+  font-size: 0.95rem;
+}
+
+@media (max-width: 1024px) {
+  .about-grid { grid-template-columns: 1fr; gap: 40px; }
+  .about-image { order: -1; }
+}

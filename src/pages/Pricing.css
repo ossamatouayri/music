@@ -1,0 +1,150 @@
+.pricing-hero {
+  padding: 160px 0 80px;
+  text-align: center;
+  background: var(--bg-secondary);
+}
+
+.pricing-hero h1 {
+  font-size: 3.5rem;
+  margin-bottom: 20px;
+}
+
+.pricing-hero p {
+  font-size: 1.2rem;
+  color: var(--color-gray);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-top: -60px;
+}
+
+.pricing-card {
+  padding: 50px 40px;
+  border-radius: 24px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.pricing-card:hover {
+  transform: translateY(-10px);
+}
+
+.pricing-card.highlighted {
+  border-color: var(--color-gold);
+  background: linear-gradient(180deg, rgba(212, 175, 55, 0.05) 0%, transparent 100%);
+  z-index: 2;
+  transform: scale(1.05);
+}
+
+.pricing-card.highlighted:hover {
+  transform: scale(1.05) translateY(-10px);
+}
+
+.popular-badge {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: var(--color-gold);
+  color: var(--bg-primary);
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.pricing-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 25px;
+}
+
+.price {
+  margin-bottom: 25px;
+  display: flex;
+  align-items: baseline;
+}
+
+.currency {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--color-gold);
+}
+
+.amount {
+  font-size: 4rem;
+  font-weight: 800;
+  color: var(--color-white);
+  line-height: 1;
+}
+
+.period {
+  font-size: 0.9rem;
+  color: var(--color-gray);
+  margin-left: 5px;
+}
+
+.pricing-card .description {
+  font-size: 0.95rem;
+  color: var(--color-gray);
+  margin-bottom: 30px;
+  min-height: 50px;
+}
+
+.features-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 40px;
+  flex: 1;
+}
+
+.features-list li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.95rem;
+}
+
+.pricing-btn {
+  width: 100%;
+  padding: 15px;
+}
+
+.pricing-faq {
+  padding: 100px 0;
+}
+
+.faq-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+.faq-item {
+  padding: 30px;
+  border-radius: 20px;
+}
+
+.faq-item h4 {
+  margin-bottom: 15px;
+  font-size: 1.1rem;
+}
+
+.faq-item p {
+  color: var(--color-gray);
+  font-size: 0.95rem;
+}
+
+@media (max-width: 1024px) {
+  .pricing-grid { grid-template-columns: 1fr; max-width: 500px; margin: 40px auto 0; }
+  .pricing-card.highlighted { transform: scale(1); }
+  .pricing-card.highlighted:hover { transform: translateY(-10px); }
+  .faq-grid { grid-template-columns: 1fr; }
+}
